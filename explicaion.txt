@@ -1,0 +1,8 @@
+La página web de la clínica SaludVida cumple con todos los requerimientos, ya que presenta una estructura clara
+y responsiva desarrollada con HTML5, CSS y Bootstrap 5, mostrando en su inicio una breve presentación de imágenes,  
+en la sección de especialidades un conjunto de tarjetas que describen los servicios médicos disponibles, 
+y en la página de reserva un formulario interactivo validado con JavaScript que permite ingresar los datos del paciente,
+elegir especialidad, fecha y hora de la cita, mostrando mensajes dinámicos de confirmación y guardando la información en el navegador mediante localStorage,
+la cual luego se refleja en la página de citas reservadas a través de una tabla organizada y adaptable; además, 
+cada sección cuenta con un botón de regresar que facilita la navegación entre páginas,
+logrando así una experiencia completa, moderna y profesional de agendamiento de citas en línea.
